@@ -1,0 +1,32 @@
+[
+  {
+    "id": 101,
+    "name": "Student User",
+    "email": "student@lms.com",
+    "phone": "+91 98765 43210",
+    "enrolledCourses": ["react-foundations", "javascript-mastery", "ui-design-systems"],
+    "completedLessons": 58,
+    "certificates": 2,
+    "weeklyHours": 12
+  },
+  {
+    "id": 102,
+    "name": "Priya Nair",
+    "email": "priya@example.com",
+    "phone": "+91 90000 11111",
+    "enrolledCourses": ["react-foundations"],
+    "completedLessons": 19,
+    "certificates": 1,
+    "weeklyHours": 7
+  },
+  {
+    "id": 103,
+    "name": "Karan Singh",
+    "email": "karan@example.com",
+    "phone": "+91 90000 22222",
+    "enrolledCourses": ["javascript-mastery", "spring-boot-api"],
+    "completedLessons": 44,
+    "certificates": 0,
+    "weeklyHours": 9
+  }
+]

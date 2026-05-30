@@ -1,0 +1,55 @@
+[
+  {
+    "id": 201,
+    "employeeName": "Ananya Sharma",
+    "designation": "React Instructor",
+    "department": "Development",
+    "email": "ananya@lms.com",
+    "status": "Active"
+  },
+
+  {
+    "id": 202,
+    "employeeName": "Rohit Mehta",
+    "designation": "JavaScript Mentor",
+    "department": "Development",
+    "email": "rohit@lms.com",
+    "status": "Active"
+  },
+
+  {
+    "id": 203,
+    "employeeName": "Mira Kapoor",
+    "designation": "UI Coach",
+    "department": "Design",
+    "email": "mira@lms.com",
+    "status": "Onboarding"
+  },
+
+  {
+    "id": 204,
+    "employeeName": "Dev Patel",
+    "designation": "Backend Mentor",
+    "department": "Development",
+    "email": "dev@lms.com",
+    "status": "Active"
+  },
+
+  {
+    "id": 205,
+    "employeeName": "Sarah Khan",
+    "designation": "Marketing Lead",
+    "department": "Marketing",
+    "email": "sarah@lms.com",
+    "status": "Inactive"
+  },
+
+  {
+    "id": 206,
+    "employeeName": "Aman Verma",
+    "designation": "Support Mentor",
+    "department": "Support",
+    "email": "aman@lms.com",
+    "status": "Active"
+  }
+]

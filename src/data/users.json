@@ -1,0 +1,19 @@
+[
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@lms.com",
+      "password": "admin123",
+      "role": "admin",
+      "avatar": "AU"
+    },
+  {
+    "id": 2,
+    "name": "Student User",
+    "email": "student@lms.com",
+    "password": "student123",
+    "role": "student",
+    "avatar": "SU"
+  }
+  
+]

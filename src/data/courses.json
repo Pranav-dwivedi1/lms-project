@@ -1,0 +1,152 @@
+[
+  {
+    "id": "react-foundations",
+    "title": "React Foundations for Beginners",
+    "category": "Frontend",
+    "level": "Beginner",
+    "instructor": "Ananya Sharma",
+
+    "price": 999,
+    "originalPrice": 4999,
+    "offerPrice": 999,
+
+    "rating": 4.8,
+    "students": 1240,
+    "duration": "8 weeks",
+    "lessons": 42,
+    "progress": 72,
+    "featured": true,
+    "premium": false,
+
+    "thumbnail": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=900&q=80",
+
+    "description": "Learn components, props, state, hooks, routing, and clean project structure by building practical mini projects.",
+
+    "courseContent": [
+      {
+        "id": 1,
+        "title": "Course Introduction",
+        "description": "Introduction to the course",
+        "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "locked": false
+      },
+
+      {
+        "id": 2,
+        "title": "Understanding Components",
+        "description": "Learn reusable React components",
+        "video": "https://www.w3schools.com/html/movie.mp4",
+        "locked": false
+      },
+
+      {
+        "id": 3,
+        "title": "React Hooks Deep Dive",
+        "description": "Master useState and useEffect",
+        "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "locked": true
+      }
+    ],
+
+    "outcomes": [
+      "Build reusable components",
+      "Use hooks confidently",
+      "Create routed React apps",
+      "Prepare for backend integration"
+    ]
+  },
+
+  {
+    "id": "javascript-mastery",
+    "title": "Modern JavaScript Mastery",
+    "category": "Programming",
+    "level": "Beginner",
+    "instructor": "Rohit Mehta",
+
+    "price": 999,
+    "originalPrice": 3999,
+    "offerPrice": 999,
+
+    "rating": 4.7,
+    "students": 980,
+    "duration": "6 weeks",
+    "lessons": 35,
+    "progress": 38,
+    "featured": true,
+    "premium": false,
+
+    "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80",
+
+    "description": "A friendly path through JavaScript fundamentals, arrays, objects, DOM logic, async code, and ES modules.",
+
+    "outcomes": [
+      "Write clean JavaScript",
+      "Understand async logic",
+      "Work with arrays and objects",
+      "Debug common errors"
+    ]
+  },
+
+  {
+    "id": "ui-design-systems",
+    "title": "UI Design Systems with Tailwind",
+    "category": "Design",
+    "level": "Intermediate",
+    "instructor": "Mira Kapoor",
+
+    "price": 1499,
+    "originalPrice": 5999,
+    "offerPrice": 1499,
+
+    "rating": 4.9,
+    "students": 760,
+    "duration": "5 weeks",
+    "lessons": 28,
+    "progress": 15,
+    "featured": true,
+    "premium": true,
+
+    "thumbnail": "https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=900&q=80",
+
+    "description": "Design clean dashboards, landing sections, cards, forms, and responsive layouts using Tailwind CSS.",
+
+    "outcomes": [
+      "Create modern UI systems",
+      "Use responsive layouts",
+      "Design polished cards",
+      "Improve visual hierarchy"
+    ]
+  },
+
+  {
+    "id": "spring-boot-api",
+    "title": "Spring Boot API Starter",
+    "category": "Backend",
+    "level": "Intermediate",
+    "instructor": "Dev Patel",
+
+    "price": 1999,
+    "originalPrice": 7999,
+    "offerPrice": 1999,
+
+    "rating": 4.6,
+    "students": 540,
+    "duration": "7 weeks",
+    "lessons": 31,
+    "progress": 0,
+    "featured": false,
+    "premium": true,
+
+    "thumbnail": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=900&q=80",
+
+    "description": "Prepare your frontend for real backend integration with Spring Boot APIs, DTOs, and authentication flows.",
+
+    "outcomes": [
+      "Understand REST APIs",
+      "Plan API contracts",
+      "Connect frontend services",
+      "Handle auth-ready data"
+    ]
+  }
+]
+
